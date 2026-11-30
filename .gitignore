@@ -1,0 +1,6 @@
+# Rust / Tauri build artifacts
+src-tauri/target/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

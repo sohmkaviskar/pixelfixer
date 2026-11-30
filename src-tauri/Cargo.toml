@@ -1,0 +1,18 @@
+[package]
+name = "pixelfixer"
+version = "0.1.0"
+description = "Pixel art recovery, palette quantization, inspection, and export desktop application"
+authors = ["sohmkaviskar"]
+edition = "2021"
+
+[lib]
+name = "pixelfixer_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
