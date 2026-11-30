@@ -1,6 +1,6 @@
 # PixelFixer Features
 
-All features documented below are verified directly against the implementation in [`PixelFixer.html`](file:///c:/Users/theco/Documents/Pixel%20Fixer/PixelFixer.html).
+All features documented below are verified directly against the implementation in [`dist/index.html`](dist/index.html) (and [`PixelFixer.html`](PixelFixer.html)) and the Rust/Tauri v2 desktop wrapper in [`src-tauri/`](src-tauri/).
 
 ---
 
@@ -118,4 +118,5 @@ Supports 8 formats with a live truncated preview (`1,400` chars), `Copy code`, a
 | Live preview & GIF89a export | **Completed** | Pure JS LZW encoder, no external dependencies. |
 | WebM / MP4 export | **Completed (Browser-dependent)** | Relies on host browser `MediaRecorder` codec support; unsupported formats disable gracefully. |
 | Blur fallback for `CanvasRenderingContext2D.filter` | **Completed (Fallback)** | Uses shrink-then-enlarge smoothing when `ctx.filter` is unavailable (e.g., older Safari). |
-| Planned features / Rust / `.exe` / installer | **Not present / Unverified** | No `TODO`s, roadmap files, Rust code, `.exe`, or installer exist in the workspace. |
+| Rust / Tauri v2 desktop app (`.exe`, NSIS, MSI) | **Completed** | Packaged in `src-tauri/` with prebuilt binaries in `releases/` (`PixelFixer.exe`, NSIS `.exe` installer, and `.msi` installer). |
+| Planned features / roadmap | **None defined** | No `TODO`s or roadmap files exist in the repository. |
